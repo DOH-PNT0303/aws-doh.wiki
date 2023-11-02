@@ -5,8 +5,8 @@
   * IAM roles 
   * Policies
 * [Cost monitoring][cost] 
-  * [Cost Explorer][cost:explorer]
-  * Tags
+  * [AWS Cost Explorer][cost:explorer]
+  * [Tags][cost:tags]
 * Computing
   * [Batch/ECS][ecs]
   * Lambda (serverless) 
@@ -20,3 +20,4 @@
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/How-to-deploy-an-EC2-instance
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
 [cost:explorer]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#aws-cost-explorer
+[cost:tags]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#tags-for-accountability-and-usage
