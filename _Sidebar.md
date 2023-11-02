@@ -18,7 +18,7 @@
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
 [security]: https://github.com/DOH-PNT0303/aws-doh/wiki/Security
 [security:iam]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#iam-roles
-[security:policies]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
+[security:policy]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Container-Services-(ECS)
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
