@@ -2,8 +2,8 @@
 * [Home][home]
 * Getting Started AWS 
 * [Security][security] 
-  * IAM roles 
-  * Policies
+  * [IAM roles][security:iam]
+  * [Policies][security:policy]
 * [Cost monitoring][cost] 
   * [AWS Cost Explorer][cost:explorer]
   * [Tags][cost:tags]
@@ -17,6 +17,8 @@
 
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
 [security]: https://github.com/DOH-PNT0303/aws-doh/wiki/Security
+[security:iam]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#iam-roles
+[security:policies]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Container-Services-(ECS)
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
