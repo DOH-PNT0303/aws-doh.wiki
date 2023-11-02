@@ -2,15 +2,15 @@
 * [Home][home]
 * Getting Started AWS 
 * Security 
- * IAM roles 
- * Policies
+  * IAM roles 
+  * Policies
 * Cost monitoring 
 * Computing
- * [Batch/ECS][ecs]
- * Lambda (serverless) 
- * [EC2][ec2]
+  * [Batch/ECS][ecs]
+  * Lambda (serverless) 
+  * [EC2][ec2]
 * Storage 
- * S3 
+  * S3 
 * Examples
 
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
