@@ -1,7 +1,7 @@
 # Navigate Me
 * [Home][home]
 * Getting Started AWS 
-* Security 
+* [Security][security] 
   * IAM roles 
   * Policies
 * [Cost monitoring][cost] 
@@ -16,6 +16,7 @@
 * Examples
 
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
+[security]: https://github.com/DOH-PNT0303/aws-doh/wiki/Security
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Container-Services-(ECS)
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
