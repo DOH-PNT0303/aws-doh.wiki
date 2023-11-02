@@ -1,1 +1,0 @@
-How might we deploy an EC2 instance? 
