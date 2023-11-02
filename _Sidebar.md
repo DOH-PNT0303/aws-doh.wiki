@@ -1,7 +1,17 @@
-# My menu
+# Navigate Me
 * [Home][home]
-* [Elastic Compute Service][ecs]
-* [EC2 Instance][ec2]
+* Getting Started AWS 
+* Security 
+ * IAM roles 
+ * Policies
+* Cost monitoring 
+* Computing
+ * [Batch/ECS][ecs]
+ * Lambda (serverless) 
+ * [EC2][ec2]
+* Storage 
+ * S3 
+* Examples
 
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
