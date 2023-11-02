@@ -4,5 +4,7 @@
 # Tags for accountability and usage 
 [Tags](https://docs.aws.amazon.com/tag-editor/latest/userguide/tagging.html) are helpful for organizing your AWS resources by categories like person, purpose, environment, etc... They can be used for EC2 instances or S3 buckets. 
 A tag consists of two parts: 
-- A tag key (for example, CostCenter, Environment, or Project). Tag keys are case sensitive.
-- A tag value (for example, 111122223333 or Production). Like tag keys, tag values are case sensitive.
+- A tag key (i.e., Project, Name). Tag keys are case sensitive.
+- A tag value (i.e., SimulationStudy, JaneDoe). Like tag keys, tag values are case sensitive.
+
+
