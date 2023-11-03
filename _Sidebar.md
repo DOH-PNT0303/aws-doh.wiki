@@ -1,7 +1,7 @@
 # Navigate Me
 * [Home][home]
 * [Getting Started AWS][intro] 
-* Computing
+* [Computing][compute]
   * [EC2][ec2]
   * [Batch/ECS][ecs]
   * Lambda (serverless) 
@@ -29,6 +29,7 @@
 [storage:ebs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#ebs-volumes
 [storage:snapshot]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#snapshots
 [storage:ami]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#amis
+[compute]: https://github.com/DOH-PNT0303/aws-doh/wiki/Computing
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Container-Services-(ECS)
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
