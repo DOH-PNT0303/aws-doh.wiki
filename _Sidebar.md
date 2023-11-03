@@ -5,8 +5,11 @@
   * [EC2][ec2]
   * [Batch/ECS][ecs]
   * Lambda (serverless) 
-* Storage 
+* [Storage][storage] 
   * S3 
+  * EBS Volumes
+  * Snapshots
+  * Amazon Machine Images (AMIs)
 * [Security][security] 
   * [IAM roles][security:iam]
   * [Policies][security:policy]
@@ -21,6 +24,7 @@
 [security]: https://github.com/DOH-PNT0303/aws-doh/wiki/Security
 [security:iam]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#iam-roles
 [security:policy]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
+[storage]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Container-Services-(ECS)
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
