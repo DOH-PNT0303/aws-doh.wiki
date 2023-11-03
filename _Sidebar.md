@@ -6,10 +6,10 @@
   * [Batch/ECS][ecs]
   * Lambda (serverless) 
 * [Storage][storage] 
-  * S3 
-  * EBS Volumes
-  * Snapshots
-  * Amazon Machine Images (AMIs)
+  * [S3][storage:s3] 
+  * [EBS Volumes][storage:ebs]
+  * [Snapshots][storage:snapshot]
+  * [Amazon Machine Images (AMIs)][storage:ami]
 * [Security][security] 
   * [IAM roles][security:iam]
   * [Policies][security:policy]
@@ -25,6 +25,10 @@
 [security:iam]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#iam-roles
 [security:policy]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
 [storage]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage
+[storage:s3]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#s3
+[storage:ebs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#ebs-volumes
+[storage:snapshot]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#snapshots
+[storage:ami]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#amis
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Container-Services-(ECS)
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
