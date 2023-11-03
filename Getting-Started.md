@@ -6,6 +6,7 @@ Cloud computing is the on-demand delivery of IT resources using a pay-as-you-go 
 Upfront expenses such as data centers, high performance computing clusters, physical servers, etc... require an initial investment before using them. These can be more cost-effective if you know that you'll be executing constant computationally intensive processes, but require in-house management and updating. Variable expenses such as cloud computing allow you to pay for only what you use which can be useful in scenarios where there is variable need for computation or if you don't know whether investing heavily in data centers and servers will be cost-effective for your needs. 
 
 
+
 # Using the AWS Console
 
 The AWS Console is the first page you'll see when you log in where you'll be able to find the various services (e.g., EC2, Cost Explorer, Lambda, S3) offered by Amazon simply by using the search box at the top of the page.  
