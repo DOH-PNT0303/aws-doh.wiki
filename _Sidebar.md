@@ -1,7 +1,7 @@
 # Navigate Me
 * [Home][home]
 * [Getting Started AWS][intro] 
-* [Computing][compute]
+* [Which Compute is Right 4 U?][compute]
   * [EC2][ec2]
   * [Batch/ECS][ecs]
   * Lambda (serverless) 
