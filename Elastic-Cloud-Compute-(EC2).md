@@ -25,31 +25,31 @@ There are different types of billing options available.
 
 You pay for the duration that your instance runs. This could be per hour or per second. This type of pricing is useful for when you want to quickly spin up instances to test workloads and get a baseline idea of average usage/run time of your workloads. 
 
-Ideal for : short-term irregular workloads that cannot be interrupted. No upfront costs or minimum contracts apply. The instances run continuously until you stop them, and you pay for only the compute time you use_
+**Ideal for:** short-term irregular workloads that cannot be interrupted. No upfront costs or minimum contracts apply. The instances run continuously until you stop them, and you pay for only the compute time you use_
 
 2. Savings Plan 
 
 This is a billing option where AWS offers low prices on EC2 usage in exchange for a commitment to a consistent amount of usage measured in dollars per hour for a one or three-year term. 
 
-Ideal for: 
+**Ideal for:** 
 
 3. Reserved Instances 
 
 These are suited for steady-state workloads or ones with predictable usage and offer you up to a 75% discount versus On-Demand pricing. You qualify for a discount once you commit to a one or three-year term and can pay for them with three payment options: all upfront, where you pay for them in full when you commit; partial upfront, where you pay for a portion when you commit; and no upfront, where you don't pay anything at the beginning. 
 
-Ideal for: 
+**Ideal for:** 
 
 4. Spot Instances 
 
 These allow you to request spare Amazon EC2 computing capacity for up to 90% off of the On-Demand price. The catch here is that AWS can reclaim the instance at any time they need it, giving you a two-minute warning to finish up work and save state. You can always resume later if needed. So when choosing Spot Instances, make sure your workloads can tolerate being interrupted. A good example of those are batch workloads. 
 
-Ideal for: 
+**Ideal for:** 
 
 5. Dedicated Hosts 
 
 These are physical hosts dedicated for your use for EC2. These are usually for meeting certain compliance requirements and nobody else will share tenancy of that host.
 
-Ideal for: 
+**Ideal for: **
 
 **How do you choose the right cost plan for you?**
 
@@ -61,7 +61,13 @@ One thing that is helpful is to use the [AWS Cost Explorer](https://github.com/D
 ## 1. Launch 
 First you need to launch an instance. You begin by selecting a template with basic configurations for your instance such as the operating system (i.e. Linux, Ubuntu, etc...). As you prepare to launch your instance you will be able to specify security settings, as well as add tags to your instance to track resource usage. 
 
+[insert gif on launching instance here]
+
 ## 2. Connect
-Now that your instance is launched you can connect to your instance. 
+Now that your instance is launched you can connect to your instance... 
+
+[insert gif on launching instance here] 
 
 ## 3. Use 
+
+[insert gif on launching instance here]
