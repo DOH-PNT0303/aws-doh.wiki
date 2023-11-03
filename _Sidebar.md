@@ -14,6 +14,7 @@
 * Storage 
   * S3 
 * Examples
+* [Additional Learning Resources][resources]
 
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
 [security]: https://github.com/DOH-PNT0303/aws-doh/wiki/Security
@@ -24,3 +25,4 @@
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
 [cost:explorer]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#aws-cost-explorer
 [cost:tags]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#tags-for-accountability-and-usage
+[resources]: https://github.com/DOH-PNT0303/aws-doh/wiki/Additional-Learning-Resources
