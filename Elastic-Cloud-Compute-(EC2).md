@@ -44,7 +44,7 @@ These are physical hosts dedicated for your use for EC2. These are usually for m
 
 **How do you choose the right cost plan for you?**
 
-One thing that is helpful is to use the AWS Cost Explorer (link), which you can use to visualize, understand, and manage your AWS costs and usage over time. If you're considering your options for Savings Plans, you can use AWS Cost Explorer to analyze your Amazon EC2 usage over the past 7, 30, or 60 days. AWS Cost Explorer also provides customized recommendations for Savings Plans. These recommendations estimate how much you could save on your monthly Amazon EC2 costs, based on previous Amazon EC2 usage and the hourly commitment amount in a 1-year or 3-year Savings Plan.
+One thing that is helpful is to use the [AWS Cost Explorer](https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#aws-cost-explorer), which you can use to visualize, understand, and manage your AWS costs and usage over time. If you're considering your options for Savings Plans, you can use AWS Cost Explorer to analyze your Amazon EC2 usage over the past 7, 30, or 60 days. AWS Cost Explorer also provides customized recommendations for Savings Plans. These recommendations estimate how much you could save on your monthly Amazon EC2 costs, based on previous Amazon EC2 usage and the hourly commitment amount in a 1-year or 3-year Savings Plan.
 
 
 # How EC2 works 
