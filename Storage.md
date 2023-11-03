@@ -7,8 +7,12 @@
 
 # Snapshots 
 
+## Creating snapshots 
+
+## Attaching snapshots to EC2 instances
+
 # AMIs 
 
-# Creating snapshots and AMIs 
+## Creating AMIs 
 
-# Attaching snapshots and AMIs to EC2 instances 
+## Attaching AMIs to EC2 instances 
