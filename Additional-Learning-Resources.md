@@ -1,1 +1,1 @@
-Are you interested in learning more about AWS? There are plenty of hands on tutorials you can access via the [AWS Skill Builder](https://skillbuilder.aws/) platform to build your cloud skills. 
+Are you interested in learning more about AWS? There are plenty of hands on tutorials you can access via the [AWS Skill Builder](https://skillbuilder.aws/) platform to help you further your cloud skills. 
