@@ -7,10 +7,10 @@ When you provision an EC2 instance, you can choose the operating system based on
 
 # How EC2 works 
 ![](https://github.com/DOH-PNT0303/aws-doh/blob/main/Images/EC2_Steps.png)
-## Launch 
+## 1. Launch 
 First you need to launch an instance. You begin by selecting a template with basic configurations for your instance such as the operating system (i.e. Linux, Ubuntu, etc...). As you prepare to launch your instance you will be able to specify security settings, as well as add tags to your instance to track resource usage. 
 
-## Connect
+## 2. Connect
 Now that your instance is launched you can connect to your instance. 
 
-## Use 
+## 3. Use 
