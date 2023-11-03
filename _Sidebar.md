@@ -1,22 +1,23 @@
 # Navigate Me
 * [Home][home]
-* Getting Started AWS 
-* [Security][security] 
-  * [IAM roles][security:iam]
-  * [Policies][security:policy]
-* [Cost monitoring][cost] 
-  * [AWS Cost Explorer][cost:explorer]
-  * [Tags][cost:tags]
+* [Getting Started AWS][intro] 
 * Computing
   * [Batch/ECS][ecs]
   * Lambda (serverless) 
   * [EC2][ec2]
 * Storage 
   * S3 
+* [Security][security] 
+  * [IAM roles][security:iam]
+  * [Policies][security:policy]
+* [Cost monitoring][cost] 
+  * [AWS Cost Explorer][cost:explorer]
+  * [Tags][cost:tags]
 * Examples
 * [Additional Learning Resources][resources]
 
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
+[intro]: https://github.com/DOH-PNT0303/aws-doh/wiki/Getting-Started
 [security]: https://github.com/DOH-PNT0303/aws-doh/wiki/Security
 [security:iam]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#iam-roles
 [security:policy]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
