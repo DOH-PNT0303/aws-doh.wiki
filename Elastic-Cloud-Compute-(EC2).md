@@ -23,7 +23,7 @@ There are different types of billing options available.
 
 1. On-Demand
 
-You pay for the duration that your instance runs. This could be per hour or per second. This type of pricing is useful for when you want to quickly spin up instances to test workloads and get a baseline idea of average usage/run time of your workloads. 
+You pay for the duration that your instance runs. This could be per hour or per second. This type of pricing is useful for when you want to quickly spin up instances to test workloads and get a baseline idea of average usage/run time of your workloads. To see the On-Demand hourly rate for your region visit the [Amazon EC2 On-Demand Instance Pricing](https://aws.amazon.com/ec2/pricing/on-demand/) page. 
 
 **Ideal for:** short-term irregular workloads that cannot be interrupted. No upfront costs or minimum contracts apply. The instances run continuously until you stop them, and you pay for only the compute time you use_
 
