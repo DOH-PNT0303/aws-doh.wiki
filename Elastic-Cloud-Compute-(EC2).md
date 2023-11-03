@@ -5,6 +5,24 @@ EC2 runs on top of physical host machines managed by AWS using virtualization te
 
 When you provision an EC2 instance, you can choose the operating system based on either Windows or Linux. You can provision thousands of EC2 instances on demand. Additionally you can configure whatever software you want to run on the instance. EC2 instances are also resizeable by vertically scaling it to make it bigger or smaller. 
 
+# Types of EC2 instances 
+There are many types of EC2 instances that you can launch and use. Each instance type is grouped under an instance family that has been optimized for certain types of computational tasks. The different instance families in EC2 are general purpose, compute optimized, memory optimized, accelerated computing, and storage optimized. 
+
+* **general purpose instances** - provide a good balance of compute, memory, and networking resources. 
+
+* **compute optimized instances** - ideal for compute-intensive tasks requiring more vCPUs (i.e., high performance computing tasks) 
+
+* **memory optimized instances** - good for memory-intensive tasks or workloads that process large datasets in memory (i.e., tasks requiring higher RAM such as graphics processing) 
+
+* **accelerate computing instances** - instances that use hardware accelerators such as Graphics Processing Units (GPUs) or Tensor Processing Units (TPUs) to perform certain tasks more efficiently than you could using CPUs (i.e., machine learning and deep learning models, graphics processing) 
+
+* **storage optimized instances** - good for workfloads requiring read write access to large datasets on local storage 
+
+# EC2 Pricing 
+There are different types of billing options available. 
+1. On-Demand 
+
+
 # How EC2 works 
 ![](https://github.com/DOH-PNT0303/aws-doh/blob/main/Images/EC2_Steps.png)
 ## 1. Launch 
