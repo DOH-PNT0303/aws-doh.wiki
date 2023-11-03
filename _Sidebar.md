@@ -2,9 +2,9 @@
 * [Home][home]
 * [Getting Started AWS][intro] 
 * Computing
+  * [EC2][ec2]
   * [Batch/ECS][ecs]
   * Lambda (serverless) 
-  * [EC2][ec2]
 * Storage 
   * S3 
 * [Security][security] 
