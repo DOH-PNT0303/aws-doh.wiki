@@ -8,7 +8,7 @@ Upfront expenses such as data centers, high performance computing clusters, phys
 
 # Using the AWS Console
 
-The AWS Console is the first page you'll see when you log in where you'll be able to find the various services (e.g., EC2, Cost Explorer, Lambda, S3) offered by Amazon simply by clicking in the search box above. 
+The AWS Console is the first page you'll see when you log in where you'll be able to find the various services (e.g., EC2, Cost Explorer, Lambda, S3) offered by Amazon simply by using the search box at the top of the page.  
 
 ![](https://github.com/DOH-PNT0303/aws-doh/blob/main/GIFs/AWS_Console_Search.gif)
 
