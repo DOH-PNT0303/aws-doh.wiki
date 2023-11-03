@@ -1,5 +1,5 @@
 # What is Cloud Computing?
-Cloud computing is the on-demand delivery of IT resources using a pay-as-you-go pricing model. This means that cloud computing allows you to request resources (i.e., 100 virtual servers, 1000 TB of storage) whenever you need them. When you're doing using them you can return them and stop paying immediately. 
+Cloud computing is the on-demand delivery of IT resources using a pay-as-you-go pricing model. This means that cloud computing allows you to request resources (i.e., 100 virtual servers, 1000 TB of storage) whenever you need them. When you're done using them you can return them and stop paying immediately. 
 
 # Trade-off Between Data Centers and Cloud Computing 
 
