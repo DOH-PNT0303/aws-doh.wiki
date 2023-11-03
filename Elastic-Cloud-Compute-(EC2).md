@@ -4,7 +4,7 @@ EC2 is an Amazon service used for gaining access to virtual servers or computers
 When you provision an EC2 instance, you can choose the operating system based on either Windows or Linux. You can provision thousands of EC2 instances on demand. Additionally you can configure whatever software you want to run on the instance. EC2 instances are resizeable by vertically scaling it to make it bigger or smaller. 
 
 # How EC2 works 
-
+![](https://github.com/DOH-PNT0303/aws-doh/blob/main/Images/EC2_Steps.png)
 ## Launch 
 First you need to launch an instance. You begin by selecting a template with basic configurations for your instance such as the operating system (i.e. Linux, Ubuntu, etc...). As you prepare to launch your instance you will be able to specify security settings, as well as add tags to your instance to track resource usage. 
 
