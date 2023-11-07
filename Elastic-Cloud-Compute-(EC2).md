@@ -69,7 +69,13 @@ Scalability involves beginning with only the resources you need and designing yo
 
 To learn how to set up an auto-scaling group please refer to this [tutorial](https://www.simplilearn.com/tutorials/aws-tutorial/aws-auto-scaling#:~:text=How%20Does%20AWS%20Auto%20Scaling%20work%3F%201%20Configure,load%20and%20maintain%20a%20steady%20count%20of%20instances.). 
 
+# EC2 Security Groups 
+These act as a virtual firewall with security group rules that control the inbound traffic and outbound traffic. 
 
+# EC2 key pairs 
+When you launch an ec2 instance you can specify an existing key pair. private key is for ssh into your linux instance. Private keys need to be stored in a private place on your computer. 
+
+ 
 # How EC2 works 
 ![](https://github.com/DOH-PNT0303/aws-doh/blob/main/Images/EC2_Steps.png)
 ## 1. Launch 
@@ -85,3 +91,4 @@ Now that your instance is launched you can connect to your instance... 
 ## 3. Use 
 
 [insert gif on launching instance here]
+
