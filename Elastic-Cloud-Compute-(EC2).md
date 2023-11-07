@@ -16,7 +16,7 @@ There are many types of EC2 instances that you can launch and use. Each instance
 
 * **accelerate computing instances** - instances that use hardware accelerators such as Graphics Processing Units (GPUs) or Tensor Processing Units (TPUs) to perform certain tasks more efficiently than you could using CPUs (i.e., machine learning and deep learning models, graphics processing) 
 
-* **storage optimized instances** - good for workfloads requiring read write access to large datasets on local storage 
+* **storage optimized instances** - good for workloads requiring read write access to large datasets on local storage 
 
 # EC2 Pricing 
 There are different types of billing options available. 
