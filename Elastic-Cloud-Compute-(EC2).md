@@ -37,7 +37,7 @@ This is a billing option where AWS offers low prices on EC2 usage in exchange fo
 
 These are suited for steady-state workloads or ones with predictable usage and offer you up to a 75% discount versus On-Demand pricing. You qualify for a discount once you commit to a one or three-year term and can pay for them with three payment options: all upfront, where you pay for them in full when you commit; partial upfront, where you pay for a portion when you commit; and no upfront, where you don't pay anything at the beginning. 
 
-**Ideal for:** 
+**Ideal for:**
 
 4. Spot Instances 
 
@@ -49,7 +49,7 @@ These allow you to request spare Amazon EC2 computing capacity for up to 90% off
 
 These are physical hosts dedicated for your use for EC2. These are usually for meeting certain compliance requirements and nobody else will share tenancy of that host.
 
-**Ideal for: **
+**Ideal for:**
 
 **How do you choose the right cost plan for you?**
 
