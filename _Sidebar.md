@@ -11,7 +11,7 @@
   * [Snapshots][storage:snapshot]
   * [Amazon Machine Images (AMIs)][storage:ami]
 * [Security][security] 
-  * [IAM roles][security:iam]
+  * [IAM][security:iam]
   * [Policies][security:policy]
 * [Cost monitoring][cost] 
   * [AWS Cost Explorer][cost:explorer]
