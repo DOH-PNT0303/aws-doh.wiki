@@ -22,7 +22,7 @@
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
 [intro]: https://github.com/DOH-PNT0303/aws-doh/wiki/Getting-Started
 [security]: https://github.com/DOH-PNT0303/aws-doh/wiki/Security
-[security:iam]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#iam-roles
+[security:iam]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#iam
 [security:policy]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
 [storage]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage
 [storage:s3]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#s3
