@@ -55,6 +55,21 @@ These are physical hosts dedicated for your use for EC2. These are usually for m
 
 One thing that is helpful is to use the [AWS Cost Explorer](https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#aws-cost-explorer), which you can use to visualize, understand, and manage your AWS costs and usage over time. If you're considering your options for Savings Plans, you can use AWS Cost Explorer to analyze your Amazon EC2 usage over the past 7, 30, or 60 days. AWS Cost Explorer also provides customized recommendations for Savings Plans. These recommendations estimate how much you could save on your monthly Amazon EC2 costs, based on previous Amazon EC2 usage and the hourly commitment amount in a 1-year or 3-year Savings Plan.
 
+# Amazon EC2 Auto Scaling
+
+Scalability involves beginning with only the resources you need and designing your architecture to automatically respond to changing demand by scaling out or in. As a result, you pay for only the resources you use. You don’t have to worry about a lack of computing capacity to meet your customers’ needs.
+The AWS service that provides this functionality for Amazon EC2 instances is Amazon EC2 Auto Scaling. By using Amazon EC2 Auto Scaling, you can add new instances to a work process when necessary and terminate them when no longer needed. There are different types of scaling plans: 
+
+* Manual scaling - This scaling helps in managing the task of building or terminating EC2 instances on its own.
+
+* Scaling based on a schedule - Developers can predict future traffic and can schedule the time for executing AWS Auto Scaling.
+
+* Scaling based on demand - This scaling lets developers define required scaling in response to client demand.
+
+* Maintaining the current instance-level - Developers configure an Auto Scaling group for managing running instances.
+
+To learn how to set up an auto-scaling group please refer to this [tutorial](https://www.simplilearn.com/tutorials/aws-tutorial/aws-auto-scaling#:~:text=How%20Does%20AWS%20Auto%20Scaling%20work%3F%201%20Configure,load%20and%20maintain%20a%20steady%20count%20of%20instances.). 
+
 
 # How EC2 works 
 ![](https://github.com/DOH-PNT0303/aws-doh/blob/main/Images/EC2_Steps.png)
