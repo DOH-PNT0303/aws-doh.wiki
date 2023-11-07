@@ -57,14 +57,13 @@ One thing that is helpful is to use the [AWS Cost Explorer](https://github.com/D
 
 # Amazon EC2 Auto Scaling
 
-Scalability involves beginning with only the resources you need and designing your architecture to automatically respond to changing demand by scaling out or in. As a result, you pay for only the resources you use. You don’t have to worry about a lack of computing capacity to meet your customers’ needs.
-The AWS service that provides this functionality for Amazon EC2 instances is Amazon EC2 Auto Scaling. By using Amazon EC2 Auto Scaling, you can add new instances to a work process when necessary and terminate them when no longer needed. There are different types of scaling plans: 
+Scalability involves beginning with only the resources you need and designing your architecture to automatically respond to changing demand by scaling out or in. As a result, you pay for only the resources you use. The AWS service that provides this functionality for Amazon EC2 instances is Amazon EC2 Auto Scaling. By using Amazon EC2 Auto Scaling, you can add new instances to a work process when necessary and terminate them when no longer needed. There are different types of scaling plans: 
 
 * Manual scaling - This scaling helps in managing the task of building or terminating EC2 instances on its own.
 
 * Scaling based on a schedule - Developers can predict future traffic and can schedule the time for executing AWS Auto Scaling.
 
-* Scaling based on demand - This scaling lets developers define required scaling in response to client demand.
+* Scaling based on demand - This scaling lets developers define required scaling in response to workload demand.
 
 * Maintaining the current instance-level - Developers configure an Auto Scaling group for managing running instances.
 
