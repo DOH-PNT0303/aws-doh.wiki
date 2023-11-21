@@ -8,6 +8,8 @@
 * [Storage][storage] 
   * [S3][storage:s3] 
   * [EBS Volumes][storage:ebs]
+  * Lake Formation 
+  * Clean Rooms 
   * [Snapshots][storage:snapshot]
   * [Amazon Machine Images (AMIs)][storage:ami]
 * [Security][security] 
@@ -17,6 +19,7 @@
   * [AWS Cost Explorer][cost:explorer]
   * [Tags][cost:tags]
 * Examples
+* CloudFormation Templates 
 * [Additional Learning Resources][resources]
 
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
