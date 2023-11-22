@@ -8,10 +8,11 @@
 * [Storage][storage] 
   * [S3][storage:s3] 
   * [EBS Volumes][storage:ebs]
-  * Lake Formation 
-  * Clean Rooms 
   * [Snapshots][storage:snapshot]
   * [Amazon Machine Images (AMIs)][storage:ami]
+  * Data Sharing 
+    * Lake Formation 
+    * Clean Rooms 
 * [Security][security] 
   * [IAM][security:iam]
   * [Policies][security:policy]
