@@ -6,6 +6,14 @@ AWS Lambda is one serverless compute option. Lambda's a service that allows you 
 While using AWS Lambda, you pay only for the compute time that you consume. Charges apply only when your code is running. 
 
 
+## How does Lambda work
+1. Upload Code to Lambda
+2. Set code to trigger from an event source 
+3. Code runs only when triggered
+4. Pay for the compute time used
+
+
+
 
 
 
