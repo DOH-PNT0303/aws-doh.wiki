@@ -34,7 +34,7 @@
 [storage:ami]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#amis
 [compute]: https://github.com/DOH-PNT0303/aws-doh/wiki/Computing
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
-[ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Container-Services-(ECS)
+[ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Batch,-Elastic-Container-Services-(ECS)-&-Elastic-Kubernetes-Services-(EKS)
 [lambda]: https://github.com/DOH-PNT0303/aws-doh/wiki/Lambda
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
 [cost:explorer]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#aws-cost-explorer
