@@ -6,6 +6,7 @@ The process of doing these tasks is called container orchestration and it turns 
 
 ECS is designed to help you run your containerized applications at scale without the hassle of managing your own container orchestration software. EKS does a similar thing, but uses different tooling and with different features. Both Amazon ECS and Amazon EKS can run on top of EC2. But if you don't want to even think about using EC2s to host your containers because you either don't need access to the underlying OS or you don't want to manage those EC2 instances, you can use a compute platform called AWS Fargate. Fargate is a serverless compute platform for ECS or EKS.
 
+## ECS vs. EKS
 
 # Components of AWS Batch
 ## Jobs 
