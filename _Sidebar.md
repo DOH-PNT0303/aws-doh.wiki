@@ -3,7 +3,7 @@
 * [Getting Started][intro] 
 * [Which Compute is Right 4 U?][compute]
   * [EC2][ec2]
-  * [Batch/ECS][ecs]
+  * [Batch/ECS/EKS][ecs]
   * [Lambda][lambda] 
 * [Storage][storage] 
   * [S3][storage:s3] 
