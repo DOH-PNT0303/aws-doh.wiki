@@ -4,7 +4,7 @@
 * [Which Compute is Right 4 U?][compute]
   * [EC2][ec2]
   * [Batch/ECS][ecs]
-  * Lambda (serverless) 
+  * [Lambda][lambda] 
 * [Storage][storage] 
   * [S3][storage:s3] 
   * [EBS Volumes][storage:ebs]
@@ -35,6 +35,7 @@
 [compute]: https://github.com/DOH-PNT0303/aws-doh/wiki/Computing
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Container-Services-(ECS)
+[lambda]: https://github.com/DOH-PNT0303/aws-doh/wiki/Lambda
 [cost]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring
 [cost:explorer]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#aws-cost-explorer
 [cost:tags]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#tags-for-accountability-and-usage
