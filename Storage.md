@@ -12,6 +12,9 @@ To create an EBS volume, you define the configuration (such as volume size and t
 Because EBS volumes are for data that needs to persist, it’s important to back up the data. You can take incremental backups of EBS volumes by creating Amazon EBS snapshots.
 
 ## gp2 vs. gp3
+gp2 and gp3 are both general purpose SSD-based EBS volumes on AWS. gp3 is the latest generation that offers you more flexibility at a lower cost. It's worth it to migrate your gp2 volumes over to gp3 if you haven't already been using it. For more detailed comparisons between the twp SSD-based EBS volume types look [here](https://aws.amazon.com/blogs/storage/migrate-your-amazon-ebs-volumes-from-gp2-to-gp3-and-save-up-to-20-on-costs/). 
+
+
 
 # EBS Snapshot 
 An [EBS snapshot](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html) is an incremental backup. This means that the first backup taken of a volume copies all the data. For subsequent backups, only the blocks of data that have changed since the most recent snapshot are saved. 
