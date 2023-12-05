@@ -23,17 +23,13 @@ Data is stored as objects, but instead of storing them in a file directory, you 
 
 And you can even stage data between different tiers. These tiers offer mechanisms for different storage use cases, such as data that needs to be accessed frequently compared to, audit data that needs to be retained for several years. Let's go through the notable ones. 
 
-The first storage class is called S3 Standard and comes with 11 nines of durability. That means an object stored in S3 Standard has a 99.999999999 percent – that's a lot of nines – probability that it will remain intact after a period of 1 year. That's pretty high. Furthermore, data is stored in such a way that AWS can sustain the concurrent loss of data in two separate storage facilities. This is because data is stored in at least three facilities. So multiple copies reside across locations. Another useful way to use Amazon S3 is static website hosting, where a static website is a collection of HTML files and each file is akin to a physical page of the actual site. You can do this by simply uploading all your HTML, static web assets, and so forth into a bucket and then checking a box to host it as a static website. You can then enter the bucket's URL and bam! Instant website. And we say static, but that doesn't mean you can't have animations and moving parts to your website. That’s a pretty awesome way to start up that coffee blog. 
-
-
+The first storage class is called S3 Standard and comes with 11 nines of durability. That means an object stored in S3 Standard has a 99.999999999 percent – that's a lot of nines – probability that it will remain intact after a period of 1 year. That's pretty high. Furthermore, data is stored in such a way that AWS can sustain the concurrent loss of data in two separate storage facilities. This is because data is stored in at least three facilities. So multiple copies reside across locations. 
 
 The next storage class is called S3 Standard-Infrequent Access or S3 Standard-IA. It’s used for data that is accessed less frequently but requires rapid access when needed. This means it's a perfect place to store backups, disaster recovery files, or any object that requires long-term storage. 
 
+Another storage class or tier retains data for several years which could be useful for things like archiving data. With this tier, you don't need it to be retrieved very rapidly. This tier is called S3 Glacier Flexible Retrieval. To use S3 Glacier Flexible Retrieval, you can simply move data to it, or you can create vaults and then populate them with archives. And if you have compliance requirements around retaining data for, say, a certain period of time, you can employ an S3 Glacier vault lock policy and lock your vault. You can specify controls such as write once, read many, or WORM, in a vault lock policy and lock the policy from future edits. Once locked, the policy can no longer be changed. You also have three options for retrieval. These range from minutes to hours, and you have the option of uploading directly to S3 Glacier Flexible Retrieval or using S3 Lifecycle policies. 
 
-
-Another storage class or tier lends itself to that example we had earlier about audit data. Say, we need to retain data for several years for auditing purposes. And we don't need it to be retrieved very rapidly. Well, then you can use S3 Glacier Flexible Retrieval to archive that data. To use S3 Glacier Flexible Retrieval, you can simply move data to it, or you can create vaults and then populate them with archives. And if you have compliance requirements around retaining data for, say, a certain period of time, you can employ an S3 Glacier vault lock policy and lock your vault. You can specify controls such as write once, read many, or WORM, in a vault lock policy and lock the policy from future edits. Once locked, the policy can no longer be changed. You also have three options for retrieval. These range from minutes to hours, and you have the option of uploading directly to S3 Glacier Flexible Retrieval or using S3 Lifecycle policies. 
-
-Lifecycle policies are policies you can create that can move data automatically between tiers. For example, say we need to keep an object in S3 Standard for 90 days, and then we want to move it to S3 Standard-IA for the next 30 days. Then after 120 days total, we want to move it to S3 Glacier Flexible Retrieval. With Lifecycle policies, you create that configuration without changing your application code, and it will perform those moves for you automatically. 
+Lifecycle policies are policies you can create that can move data automatically between tiers. For example, say we need to keep an object in S3 Standard for 90 days, and then we want to move it to S3 Standard-IA for the next 30 days. Then after 120 days total, we want to move it to S3 Glacier Flexible Retrieval. With Lifecycle policies, you create that configuration, and it will perform those moves for you automatically. 
 
 There are also other storage classes like S3 One Zone-Infrequent Access, S3 Glacier Instant Retrieval, and S3 Glacier Deep Archive that you can use. 
 
@@ -47,8 +43,6 @@ Pricing: operating AWS is more expensive in certain regions due to regulations a
 ## Availability Zones 
 An Availability Zone is a single data center or a group of data centers within a Region. Availability Zones are located tens of miles apart from each other. This is close enough to have low latency (the time between when content requested and received) between Availability Zones. However, if a disaster occurs in one part of the Region, they are distant enough to reduce the chance that multiple Availability Zones are affected.
  
-
-
 
 
 ## Creating snapshots 
