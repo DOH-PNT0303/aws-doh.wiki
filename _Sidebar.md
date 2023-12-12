@@ -31,7 +31,7 @@
 [security:policy]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
 [storage]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage
 [storage:s3]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#s3
-[storage:ebs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#ebs-volumes
+[storage:ebs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#amazon-block-storage
 [storage:snapshot]: https://github.com/DOH-PNT0303/aws-doh/wiki/Snapshots-&-AMIs
 [storage:ami]: https://github.com/DOH-PNT0303/aws-doh/wiki/Snapshots-&-AMIs
 [compute]: https://github.com/DOH-PNT0303/aws-doh/wiki/Computing
