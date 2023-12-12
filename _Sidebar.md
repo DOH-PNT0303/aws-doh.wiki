@@ -8,9 +8,10 @@
 * [Storage][storage] 
   * [S3][storage:s3] 
   * [EBS Volumes][storage:ebs]
+* Backing Up Data & Software Installations  
   * [Snapshots][storage:snapshot]
   * [Amazon Machine Images (AMIs)][storage:ami]
-  * Data Sharing 
+* Data Sharing & Data Lakes
     * Lake Formation 
     * Clean Rooms 
 * [Security][security] 
