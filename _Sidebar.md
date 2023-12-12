@@ -5,6 +5,7 @@
   * [EC2][ec2]
   * [Batch/ECS/EKS][ecs]
   * [Lambda][lambda] 
+* Virtual Privacy Cloud (VPC) & subnets
 * [Storage][storage] 
   * [S3][storage:s3] 
   * [EBS Volumes][storage:ebs]
