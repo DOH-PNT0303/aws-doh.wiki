@@ -32,8 +32,8 @@
 [storage]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage
 [storage:s3]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#s3
 [storage:ebs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#ebs-volumes
-[storage:snapshot]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#snapshots
-[storage:ami]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#amis
+[storage:snapshot]: https://github.com/DOH-PNT0303/aws-doh/wiki/Snapshots-&-AMIs
+[storage:ami]: https://github.com/DOH-PNT0303/aws-doh/wiki/Snapshots-&-AMIs
 [compute]: https://github.com/DOH-PNT0303/aws-doh/wiki/Computing
 [ec2]: https://github.com/DOH-PNT0303/aws-doh/wiki/Elastic-Cloud-Compute-(EC2)
 [ecs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Batch,-Elastic-Container-Services-(ECS)-&-Elastic-Kubernetes-Services-(EKS)
