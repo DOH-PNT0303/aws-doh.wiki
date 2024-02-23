@@ -12,9 +12,8 @@
 * Backing Up Data & Software Installations  
   * [Snapshots][storage:snapshot]
   * [Amazon Machine Images (AMIs)][storage:ami]
-* Data Sharing & Data Lakes
-    * Lake Formation 
-    * Clean Rooms 
+* Data Sharing 
+    * [S3 bucket sharing][sharing:s3]
 * [Security][security] 
   * [IAM][security:iam]
   * [Policies][security:policy]
@@ -43,3 +42,4 @@
 [cost:explorer]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#aws-cost-explorer
 [cost:tags]: https://github.com/DOH-PNT0303/aws-doh/wiki/Cost-monitoring#tags-for-accountability-and-usage
 [resources]: https://github.com/DOH-PNT0303/aws-doh/wiki/Additional-Learning-Resources
+[sharing:s3]: https://github.com/DOH-PNT0303/aws-doh/wiki/Data-Sharing
