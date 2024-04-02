@@ -32,3 +32,7 @@ If the output shows: ```/dev/xvdf: data``` it means your volume is empty
 
 ```cd /newvolume```
 ```df -h ```
+
+
+
+If you come across "permission denied" access to the newly created folder ```newvolume/``` you need to modify the permissions associated with that folder. To do so run: ```sudo chmod 777 /newvolume```
