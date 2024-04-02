@@ -28,7 +28,7 @@ If the output shows: ```/dev/xvdf: data``` it means your volume is empty
 
 ```sudo mount /dev/xvdf /newvolume/```
 
-9. cd into newvolume directory and check the disk space to validate the volume mount.
+9. ```cd``` into ```newvolume/``` directory and check the disk space to validate the volume mount.
 
-```cd /newvolume
-df -h .```
+```cd /newvolume```
+```df -h ```
