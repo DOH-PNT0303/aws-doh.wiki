@@ -9,6 +9,7 @@
 * [Storage][storage] 
   * [S3][storage:s3] 
   * [EBS Volumes][storage:ebs]
+     * [Adding Storage to EC2 Instance][storage:ebs:add]
 * Backing Up Data & Software Installations  
   * [Snapshots][storage:snapshot]
   * [Amazon Machine Images (AMIs)][storage:ami]
@@ -32,6 +33,7 @@
 [storage]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage
 [storage:s3]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#s3
 [storage:ebs]: https://github.com/DOH-PNT0303/aws-doh/wiki/Storage#amazon-block-storage
+[storage:ebs:add]:https://github.com/DOH-PNT0303/aws-doh/wiki/Adding-storage-to-an-existing-EC2-instance
 [storage:snapshot]: https://github.com/DOH-PNT0303/aws-doh/wiki/Snapshots-&-AMIs
 [storage:ami]: https://github.com/DOH-PNT0303/aws-doh/wiki/Snapshots-&-AMIs
 [compute]: https://github.com/DOH-PNT0303/aws-doh/wiki/Computing
