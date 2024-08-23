@@ -36,3 +36,6 @@ If the output shows: ```/dev/xvdf: data``` it means your volume is empty
 
 
 If you come across "permission denied" access to the newly created folder ```newvolume/``` you need to modify the permissions associated with that folder. To do so run: ```sudo chmod 777 /newvolume```
+
+
+If you're connecting this to your google chrome remote desktop your ```newvolume/``` folder should be located in your ```Other Locations``` folder where you can interact with it. 
