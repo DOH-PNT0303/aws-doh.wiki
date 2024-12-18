@@ -1,6 +1,19 @@
 # What is Cloud Computing?
 Cloud computing is the on-demand delivery of IT resources using a pay-as-you-go pricing model. This means that cloud computing allows you to request resources (i.e., 100 virtual servers, 1000 TB of storage) whenever you need them. When you're done using them you can return them and stop paying immediately. 
 
+# Choosing Between Cloud and Local Machine
+## 1. When to Use Cloud Computing 
+* Large-scale analyses that require dynamic scaling of compute resources. 
+* Projects with unpredictable or large storage needs. 
+* Greater flexibility for software installation and environment customization. 
+* Collaborations that require frequent data sharing of Category 1 public data only. 
+* Testing compatibility of software and pipelines across other operating systems. 
+
+## 2. When to Use Local Machines 
+* Smaller analyses that can be efficiently completed on existing hardware. 
+* Situations requiring handling of sensitive data (Category 2-4), enhanced security, or offline operation. 
+* Cost-sensitive projects with minimal resource requirements. 
+
 # Ways to interact with AWS Services 
 How do I actually interact with these AWS services? And the answer is APIs. In AWS, everything is an API call. An API is an application programming interface. And what that means is, there are pre determined ways for you to interact with AWS services. And you can invoke or call these APIs to provision, configure, and manage your AWS resources. You can make API calls using the AWS Management Console or AWS CLI. 
 
@@ -20,7 +33,6 @@ To save time when making API requests, you can use the AWS Command Line Interfac
 By using AWS CLI, you can automate the actions that your services and applications perform through scripts. For example, you can use commands to launch an Amazon EC2 instance, connect an Amazon EC2 instance to a specific Auto Scaling group, and more.
 
 More information on how to set up and use AWS CLI can be found [here](https://github.com/DOH-PNT0303/aws-doh/wiki/Setting-Up-AWS-CLI-and-Managing-Profiles). 
-
 
 # Pros and Cons of Cloud Computing
 When working in genomic epidemiology, selecting the right computational environment is critical for ensuring efficient data analysis, secure handling of sensitive data, and cost-effective resource allocation. Below, we outline key considerations for using cloud computing versus local machines, focusing on their respective strengths, trade-offs, and how they apply to genomic epidemiology workflows.
@@ -57,20 +69,6 @@ When working in genomic epidemiology, selecting the right computational environm
 * **Compliance Challenges**: Handling sensitive data (e.g., patient metadata) on the cloud requires strict adherence to regulations like HIPAA or GDPR, which can add complexity. Currently, our WA DOH environments are only secured for **Category 1 data**. 
 
 * **Shared Responsibility**: Security in the cloud follows a shared responsibility model. While the cloud provider secures the infrastructure, users are responsible for securing their applications and data.
-
-
-# Choosing Between Cloud and Local Machine
-## 1. When to Use Cloud Computing 
-* Large-scale analyses that require dynamic scaling of compute resources. 
-* Projects with unpredictable or large storage needs. 
-* Greater flexibility for software installation and environment customization. 
-* Collaborations that require frequent data sharing of Category 1 public data only. 
-* Testing compatibility of software and pipelines across other operating systems. 
-
-## 2. When to Use Local Machines 
-* Smaller analyses that can be efficiently completed on existing hardware. 
-* Situations requiring handling of sensitive data (Category 2-4), enhanced security, or offline operation. 
-* Cost-sensitive projects with minimal resource requirements. 
 
 
 # Trade-off Between Data Centers and Cloud Computing 
