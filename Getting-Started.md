@@ -1,15 +1,8 @@
 # What is Cloud Computing?
 Cloud computing is the on-demand delivery of IT resources using a pay-as-you-go pricing model. This means that cloud computing allows you to request resources (i.e., 100 virtual servers, 1000 TB of storage) whenever you need them. When you're done using them you can return them and stop paying immediately. 
 
-# Trade-off Between Data Centers and Cloud Computing 
-
-Upfront expenses such as data centers, high performance computing clusters, physical servers, etc... require an initial investment before using them. These can be more cost-effective if you know that you'll be executing constant computationally intensive processes, but require in-house management and updating. Variable expenses such as cloud computing allow you to pay for only what you use which can be useful in scenarios where there is variable need for computation or if you don't know whether investing heavily in data centers and servers will be cost-effective for your needs. 
-
-![](https://github.com/DOH-PNT0303/aws-doh/blob/main/Images/Cloud_Computing_PROS_CONS.png)
-
 # Ways to interact with AWS Services 
 How do I actually interact with these AWS services? And the answer is APIs. In AWS, everything is an API call. An API is an application programming interface. And what that means is, there are pre determined ways for you to interact with AWS services. And you can invoke or call these APIs to provision, configure, and manage your AWS resources. You can make API calls using the AWS Management Console or AWS CLI. 
-
 
 ## Using the AWS Management Console
 
@@ -79,3 +72,9 @@ When working in genomic epidemiology, selecting the right computational environm
 * Situations requiring handling of sensitive data (Category 2-4), enhanced security, or offline operation. 
 * Cost-sensitive projects with minimal resource requirements. 
 
+
+# Trade-off Between Data Centers and Cloud Computing 
+
+Upfront expenses such as data centers, high performance computing clusters, physical servers, etc... require an initial investment before using them. These can be more cost-effective if you know that you'll be executing constant computationally intensive processes, but require in-house management and updating. Variable expenses such as cloud computing allow you to pay for only what you use which can be useful in scenarios where there is variable need for computation or if you don't know whether investing heavily in data centers and servers will be cost-effective for your needs. 
+
+![](https://github.com/DOH-PNT0303/aws-doh/blob/main/Images/Cloud_Computing_PROS_CONS.png)
