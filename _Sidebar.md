@@ -1,6 +1,7 @@
 # Navigate Me
 * [Home][home]
 * [Getting Started][intro] 
+* [AWS CLI][awscli]
 * [Which Compute is Right 4 U?][compute]
   * [EC2][ec2]
   * [Batch/ECS/EKS][ecs]
@@ -21,12 +22,12 @@
 * [Cost monitoring][cost] 
   * [AWS Cost Explorer][cost:explorer]
   * [Tags][cost:tags]
-* Examples
 * CloudFormation Templates 
 * [Additional Learning Resources][resources]
 
 [home]: https://github.com/DOH-PNT0303/aws-doh/wiki
 [intro]: https://github.com/DOH-PNT0303/aws-doh/wiki/Getting-Started
+[awscli]: https://github.com/DOH-PNT0303/aws-doh/wiki/Setting-Up-AWS-CLI-and-Managing-Profiles
 [security]: https://github.com/DOH-PNT0303/aws-doh/wiki/Security
 [security:iam]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#iam
 [security:policy]:https://github.com/DOH-PNT0303/aws-doh/wiki/Security#policies
