@@ -15,6 +15,7 @@ Install AWS CLI based on your operating system. Instructions can be found [here]
 To configure the AWS CLI for your account, you need your AWS Access Key ID and Secret Access Key 
 
 **Initial Configuration**
+
 Run the following command to configure the AWS CLI: 
 ```
 aws configure 
@@ -32,7 +33,7 @@ This creates two files in the `~/.aws/ directory` (Linux/MacOS) or `%USERPROFILE
 # 4. What is the `~/.aws/credentials` File? 
 The `~/.aws/credentials` file stores the access keys used by the AWS CLI to authenticate with AWS services. It contains profiles, where each profile represents a set of credentials for a specific AWS account.
 
-**Example Structure of `~/.aws/credentials` File
+* Example Structure of `~/.aws/credentials` File
 ```
 [default]
 aws_access_key_id = YOUR_ACCESS_KEY
