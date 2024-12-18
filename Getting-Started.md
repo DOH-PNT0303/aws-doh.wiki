@@ -26,3 +26,55 @@ To save time when making API requests, you can use the AWS Command Line Interfac
 
 By using AWS CLI, you can automate the actions that your services and applications perform through scripts. For example, you can use commands to launch an Amazon EC2 instance, connect an Amazon EC2 instance to a specific Auto Scaling group, and more.
 
+
+# Cloud Computing vs. Local Machine for Genomic Epidemiology Teams 
+When working in genomic epidemiology, selecting the right computational environment is critical for ensuring efficient data analysis, secure handling of sensitive data, and cost-effective resource allocation. Below, we outline key considerations for using cloud computing versus local machines, focusing on their respective strengths, trade-offs, and how they apply to genomic epidemiology workflows.
+
+## Advantages of Cloud Computing 
+### 1. Flexible Storage Sizes 
+* Large Dataset Handling: Genomic epidemiology often involves analyzing massive datasets, including whole genome sequences, metadata, and alignment files. The cloud provides virtually unlimited storage, making it easy to scale as data size increases.
+
+* Pay-As-You-Go: Cloud platforms allow teams to pay only for the storage they use, offering cost efficiency for projects with fluctuating data needs.
+
+* Data Backup and Redundancy: Cloud providers typically offer built-in data redundancy and disaster recovery options, minimizing the risk of data loss.
+
+### 2. Scalable Compute Resources 
+* Dynamic Scaling: Cloud computing offers the ability to scale compute power up or down based on the analysis requirements. For example, small analyses may require minimal CPU and RAM. Large phylogenetic analyses or Bayesian modeling can leverage high-performance computing (HPC) clusters or GPUs.
+
+* Speed: Access to large compute clusters can significantly reduce the runtime of computationally intensive workflows, such as assembling large viral genomes or running simulations for outbreak modeling.
+
+### 3. Flexibility in Software and Permissions 
+* Custom Environments: Cloud platforms support containerization tools like Docker and Singularity, allowing teams to package and run specific software versions with all dependencies. This eliminates compatibility issues often encountered on local machines.
+
+* Collaboration Across Teams: Cloud-based environments make it easier to share workflows and outputs with collaborators globally, avoiding the need to manually transfer files.
+
+* User Permissions: Cloud solutions provide fine-grained access control, enabling teams to assign roles and restrict sensitive operations to authorized personnel.
+
+## Challenges of Cloud Computing
+
+### 1. Cost Considerations
+*Variable Costs: While cloud computing offers flexibility, costs can accumulate quickly, especially for high-compute tasks or large datasets.
+
+* Budget Planning: Genomic teams must carefully monitor usage and optimize workflows to avoid unexpected expenses.
+
+### 2. Security Vulnerabilities
+
+* Data Breaches: Despite robust security measures, cloud environments are still vulnerable to breaches, especially if access controls are not properly configured.
+
+* Compliance Challenges: Handling sensitive data (e.g., patient metadata) on the cloud requires strict adherence to regulations like HIPAA or GDPR, which can add complexity.
+
+* Shared Responsibility: Security in the cloud follows a shared responsibility model. While the cloud provider secures the infrastructure, users are responsible for securing their applications and data.
+
+
+# Best Practices for Choosing Between Cloud and Local Machine
+## 1. When to Use Cloud Computing 
+* Large-scale analyses that require dynamic scaling of compute resources. 
+* Projects with unpredictable or large storage needs. 
+* Need for greater flexibility for installing software. 
+* Collaborations that require frequent data sharing of Category 1 public data only. 
+
+## 2. When to Use Local Machines 
+* Smaller analyses that can be efficiently completed on existing hardware. 
+* Situations requiring handling of sensitive data (Category 2-4), enhanced security, or offline operation. 
+* Cost-sensitive projects with minimal resource requirements. 
+
