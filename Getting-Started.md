@@ -68,8 +68,9 @@ When working in genomic epidemiology, selecting the right computational environm
 ## 1. When to Use Cloud Computing 
 * Large-scale analyses that require dynamic scaling of compute resources. 
 * Projects with unpredictable or large storage needs. 
-* Need for greater flexibility for installing software. 
+* Greater flexibility for software installation and environment customization. 
 * Collaborations that require frequent data sharing of Category 1 public data only. 
+* Testing compatibility of software and pipelines across other operating systems. 
 
 ## 2. When to Use Local Machines 
 * Smaller analyses that can be efficiently completed on existing hardware. 
