@@ -26,6 +26,8 @@ To save time when making API requests, you can use the AWS Command Line Interfac
 
 By using AWS CLI, you can automate the actions that your services and applications perform through scripts. For example, you can use commands to launch an Amazon EC2 instance, connect an Amazon EC2 instance to a specific Auto Scaling group, and more.
 
+More information on how to set up and use AWS CLI can be found [here](https://github.com/DOH-PNT0303/aws-doh/wiki/Setting-Up-AWS-CLI-and-Managing-Profiles). 
+
 
 # Pros and Cons of Cloud Computing
 When working in genomic epidemiology, selecting the right computational environment is critical for ensuring efficient data analysis, secure handling of sensitive data, and cost-effective resource allocation. Below, we outline key considerations for using cloud computing versus local machines, focusing on their respective strengths, trade-offs, and how they apply to genomic epidemiology workflows.
