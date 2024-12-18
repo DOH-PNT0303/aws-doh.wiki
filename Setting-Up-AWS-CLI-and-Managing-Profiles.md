@@ -18,7 +18,7 @@ To configure the AWS CLI for your account, you need your AWS Access Key ID and S
 
 Run the following command to configure the AWS CLI: 
 ```
-aws configure 
+aws configure --profile <profile-name> 
 ```
 You will be prompted to provide; 
 * AWS Access Key ID 
