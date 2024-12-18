@@ -62,16 +62,16 @@ aws_secret_access_key = NEW_SECRET_KEY
 ```
 
 **Switching Between Profiles**
-Use the --profile flag with AWS CLI commands to specify a profile:
+1. Use the --profile flag with AWS CLI commands to specify a profile:
 ```
 aws s3 ls --profile <profile-name> 
 ```
-You can use this --profile flag for commands involving S3: 
+You can also use this --profile flag for commands involving S3: 
 ```
 aws s3 cp s3://bucket1/file.txt s3://bucket2/file.txt --profile <profile-name> 
 ```
 
-You can set a profile as default for the sessions temporarily if you don't want to use the --profile flag 
+2. You can set a profile as default for the sessions temporarily if you don't want to use the --profile flag 
 ```
 export AWS_PROFILE=account1   # Linux/macOS
 set AWS_PROFILE=account1      # Windows
