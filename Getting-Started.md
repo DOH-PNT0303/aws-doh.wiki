@@ -27,7 +27,7 @@ To save time when making API requests, you can use the AWS Command Line Interfac
 By using AWS CLI, you can automate the actions that your services and applications perform through scripts. For example, you can use commands to launch an Amazon EC2 instance, connect an Amazon EC2 instance to a specific Auto Scaling group, and more.
 
 
-# Cloud Computing vs. Local Machine for Genomic Epidemiology Teams 
+# Cloud Computing vs. Local Machine for MEP 
 When working in genomic epidemiology, selecting the right computational environment is critical for ensuring efficient data analysis, secure handling of sensitive data, and cost-effective resource allocation. Below, we outline key considerations for using cloud computing versus local machines, focusing on their respective strengths, trade-offs, and how they apply to genomic epidemiology workflows.
 
 ## Advantages of Cloud Computing 
@@ -64,7 +64,7 @@ When working in genomic epidemiology, selecting the right computational environm
 * **Shared Responsibility**: Security in the cloud follows a shared responsibility model. While the cloud provider secures the infrastructure, users are responsible for securing their applications and data.
 
 
-# Best Practices for Choosing Between Cloud and Local Machine
+# Choosing Between Cloud and Local Machine
 ## 1. When to Use Cloud Computing 
 * Large-scale analyses that require dynamic scaling of compute resources. 
 * Projects with unpredictable or large storage needs. 
