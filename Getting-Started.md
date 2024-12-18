@@ -32,28 +32,26 @@ When working in genomic epidemiology, selecting the right computational environm
 
 ## Advantages of Cloud Computing 
 ### 1. Flexible Storage Sizes 
-* Large Dataset Handling: Genomic epidemiology often involves analyzing massive datasets, including whole genome sequences, metadata, and alignment files. The cloud provides virtually unlimited storage, making it easy to scale as data size increases.
+* **Large Dataset Handling**: Genomic epidemiology often involves analyzing massive datasets, including whole genome sequences, metadata, and alignment files. The cloud provides virtually unlimited storage, making it easy to scale as data size increases.
 
-* Pay-As-You-Go: Cloud platforms allow teams to pay only for the storage they use, offering cost efficiency for projects with fluctuating data needs.
+* **Pay-As-You-Go**: Cloud platforms allow teams to pay only for the storage they use, offering cost efficiency for projects with fluctuating data needs.
 
-* Data Backup and Redundancy: Cloud providers typically offer built-in data redundancy and disaster recovery options, minimizing the risk of data loss.
+* **Data Backup and Redundancy**: Cloud providers typically offer built-in data redundancy and disaster recovery options, minimizing the risk of data loss.
 
 ### 2. Scalable Compute Resources 
-* Dynamic Scaling: Cloud computing offers the ability to scale compute power up or down based on the analysis requirements. For example, small analyses may require minimal CPU and RAM. Large phylogenetic analyses or Bayesian modeling can leverage high-performance computing (HPC) clusters or GPUs.
+* **Dynamic Scaling**: Cloud computing offers the ability to scale compute power up or down based on the analysis requirements. For example, small analyses may require minimal CPU and RAM. Large phylogenetic analyses or Bayesian modeling can leverage high-performance computing (HPC) clusters or GPUs.
 
-* Speed: Access to large compute clusters can significantly reduce the runtime of computationally intensive workflows, such as assembling large viral genomes or running simulations for outbreak modeling.
+* **Speed**: Access to large compute clusters can significantly reduce the runtime of computationally intensive workflows, such as assembling large viral genomes or running simulations for outbreak modeling.
 
-### 3. Flexibility in Software and Permissions 
-* Custom Environments: Cloud platforms support containerization tools like Docker and Singularity, allowing teams to package and run specific software versions with all dependencies. This eliminates compatibility issues often encountered on local machines.
+### 3. Flexibility in Software Management and Collaboration
+* **Custom Environments**: Currently, our cloud-based environments support the user's ability to flexibly manage their own software and dependencies.
 
-* Collaboration Across Teams: Cloud-based environments make it easier to share workflows and outputs with collaborators globally, avoiding the need to manually transfer files.
-
-* User Permissions: Cloud solutions provide fine-grained access control, enabling teams to assign roles and restrict sensitive operations to authorized personnel.
+* **Collaboration Across Teams**: Cloud-based environments make it easier to share workflows and outputs with collaborators globally, avoiding the need to manually transfer files.
 
 ## Challenges of Cloud Computing
 
 ### 1. Cost Considerations
-*Variable Costs: While cloud computing offers flexibility, costs can accumulate quickly, especially for high-compute tasks or large datasets.
+* Variable Costs: While cloud computing offers flexibility, costs can accumulate quickly, especially for high-compute tasks or large datasets.
 
 * Budget Planning: Genomic teams must carefully monitor usage and optimize workflows to avoid unexpected expenses.
 
@@ -61,7 +59,7 @@ When working in genomic epidemiology, selecting the right computational environm
 
 * Data Breaches: Despite robust security measures, cloud environments are still vulnerable to breaches, especially if access controls are not properly configured.
 
-* Compliance Challenges: Handling sensitive data (e.g., patient metadata) on the cloud requires strict adherence to regulations like HIPAA or GDPR, which can add complexity.
+* Compliance Challenges: Handling sensitive data (e.g., patient metadata) on the cloud requires strict adherence to regulations like HIPAA or GDPR, which can add complexity. Currently, our WA DOH environments are only secured for **Category 1 data**. 
 
 * Shared Responsibility: Security in the cloud follows a shared responsibility model. While the cloud provider secures the infrastructure, users are responsible for securing their applications and data.
 
