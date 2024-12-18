@@ -51,17 +51,17 @@ When working in genomic epidemiology, selecting the right computational environm
 ## Challenges of Cloud Computing
 
 ### 1. Cost Considerations
-* Variable Costs: While cloud computing offers flexibility, costs can accumulate quickly, especially for high-compute tasks or large datasets.
+* **Variable Costs**: While cloud computing offers flexibility, costs can accumulate quickly, especially for high-compute tasks or large datasets.
 
-* Budget Planning: Genomic teams must carefully monitor usage and optimize workflows to avoid unexpected expenses.
+* **Budget Planning**: Genomic teams must carefully monitor usage and optimize workflows to avoid unexpected expenses.
 
 ### 2. Security Vulnerabilities
 
-* Data Breaches: Despite robust security measures, cloud environments are still vulnerable to breaches, especially if access controls are not properly configured.
+* **Data Breaches**: Despite robust security measures, cloud environments are still vulnerable to breaches, especially if access controls are not properly configured.
 
-* Compliance Challenges: Handling sensitive data (e.g., patient metadata) on the cloud requires strict adherence to regulations like HIPAA or GDPR, which can add complexity. Currently, our WA DOH environments are only secured for **Category 1 data**. 
+* **Compliance Challenges**: Handling sensitive data (e.g., patient metadata) on the cloud requires strict adherence to regulations like HIPAA or GDPR, which can add complexity. Currently, our WA DOH environments are only secured for **Category 1 data**. 
 
-* Shared Responsibility: Security in the cloud follows a shared responsibility model. While the cloud provider secures the infrastructure, users are responsible for securing their applications and data.
+* **Shared Responsibility**: Security in the cloud follows a shared responsibility model. While the cloud provider secures the infrastructure, users are responsible for securing their applications and data.
 
 
 # Best Practices for Choosing Between Cloud and Local Machine
